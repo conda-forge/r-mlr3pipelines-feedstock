@@ -3,7 +3,7 @@
 
 package:
   name: r-mlr3pipelines
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c3c19d805ad1aada029899d372f7850ae7967ff1d193ae0dd5ca710bb86eca2b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
